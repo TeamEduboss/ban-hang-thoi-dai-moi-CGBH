@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nghệ Thuật Bán Hàng 5P Hiện Đại - Từ Thợ Săn đến Nông Dân</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #1E40AF, #A21CAF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-bg {
+            background-color: #f8fafc;
+            background-image: radial-gradient(#dbeafe 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .section-fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .section-fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 20px;
+            height: 100%;
+            width: 4px;
+            background: #e5e7eb;
+            border-radius: 2px;
+        }
+        .timeline-item {
+            position: relative;
+            padding-left: 60px; /* Space for the icon and line */
+            padding-bottom: 40px;
+        }
+         .timeline-item:last-child {
+            padding-bottom: 0;
+        }
+        .timeline-icon {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #fff;
+            border: 4px solid #e5e7eb;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-700">
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl md:text-2xl font-bold text-gray-800">
+                <span class="gradient-text">Nghệ Thuật Bán Hàng 5P</span>
+            </h1>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg">
+            <div class="container mx-auto px-6 py-20 text-center">
+                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-4 leading-tight">BÍ MẬT BÁN HÀNG THỜI ĐẠI MỚI</h2>
+                <p class="text-2xl md:text-3xl font-bold gradient-text mb-6">Chinh Phục Khách Hàng Từ Trái Tim</p>
+                <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                    Mô hình bán hàng cũ bắt đầu từ sản phẩm. Mô hình mới bắt đầu từ <strong>CON NGƯỜI</strong>. Khám phá công thức 5P đã được chứng minh để biến khách hàng thành đối tác.
+                </p>
+                <a href="#comparison" class="bg-gray-900 text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-gray-700 transition duration-300">
+                    Ôn Tập Công Thức 5P
+                </a>
+            </div>
+        </section>
+
+        <!-- Section: Old vs New Model Comparison -->
+        <section id="comparison" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 section-fade-in">
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-3">Ngã Rẽ Của Người Bán Hàng</h2>
+                    <p class="text-lg text-gray-600">Bạn chọn lối mòn cũ hay con đường mới? Sự khác biệt nằm ở cách bạn phân bổ thời gian và tâm huyết.</p>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <!-- Old Model -->
+                    <div class="bg-red-50/50 p-8 rounded-2xl border-2 border-red-200 section-fade-in">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-red-100 p-2 rounded-full mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" transform="rotate(-45 12 12)" /></svg></div>
+                            <h3 class="text-2xl font-bold text-red-800">Lối Mòn "Thợ Săn"</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">Tư duy "ăn xổi": tập trung vào chốt sale, cạnh tranh bằng giá và khuyến mại, bỏ qua việc xây dựng nền tảng niềm tin.</p>
+                        <div class="space-y-4 mb-6">
+                            <div class="text-sm font-semibold mb-2">PHÂN BỔ THỜI GIAN:</div>
+                            <p class="text-sm text-gray-600 mb-3">Cách làm này dành phần lớn thời gian (70%) để nói và chốt, trong khi chỉ dành một phần rất nhỏ để xây dựng niềm tin.</p>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex items-center">
+                                    <span class="font-bold text-red-600 text-lg w-12">40%</span>
+                                    <div class="w-full bg-red-200 rounded-full h-5"><div class="bg-red-500 h-5 rounded-full" style="width: 40%"></div></div>
+                                    <span class="ml-3 font-medium">Chốt Sale</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="font-bold text-red-600 text-lg w-12">30%</span>
+                                    <div class="w-full bg-red-200 rounded-full h-5"><div class="bg-red-500 h-5 rounded-full" style="width: 30%"></div></div>
+                                    <span class="ml-3 font-medium">Trình Bày</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="font-bold text-gray-500 text-lg w-12">20%</span>
+                                    <div class="w-full bg-gray-200 rounded-full h-5"><div class="bg-gray-400 h-5 rounded-full" style="width: 20%"></div></div>
+                                    <span class="ml-3">Tìm Hiểu Nhu Cầu</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="font-bold text-gray-500 text-lg w-12">10%</span>
+                                    <div class="w-full bg-gray-200 rounded-full h-5"><div class="bg-gray-400 h-5 rounded-full" style="width: 10%"></div></div>
+                                    <span class="ml-3">Xây Dựng Quan Hệ</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-red-100 p-4 rounded-lg">
+                            <p class="font-bold text-red-900">Vấn đề cốt lõi:</p>
+                            <p class="text-red-800">"Bạn cố gắng chốt sale khi khách hàng không tin mình. Bạn trình bày giải pháp khi không thực sự hiểu nhu cầu của họ."</p>
+                        </div>
+                    </div>
+
+                    <!-- New Model -->
+                    <div class="bg-blue-50/50 p-8 rounded-2xl border-2 border-blue-200 section-fade-in">
+                         <div class="flex items-center mb-4">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" /></svg></div>
+                            <h3 class="text-2xl font-bold text-blue-800">Con Đường "Nông Dân"</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">Tư duy "nuôi trồng": kiên nhẫn gieo mầm niềm tin, vun trồng mối quan hệ, thấu hiểu để mang lại "trái ngọt" là sự tin tưởng.</p>
+                        <div class="space-y-4 mb-6">
+                             <div class="text-sm font-semibold mb-2">PHÂN BỔ THỜI GIAN:</div>
+                             <p class="text-sm text-gray-600 mb-3">Phương pháp mới đảo ngược hoàn toàn: dành phần lớn thời gian (70%) để lắng nghe và thấu hiểu. Việc chốt sale chỉ là kết quả tất yếu.</p>
+                             <div class="space-y-2 text-sm">
+                                <div class="flex items-center">
+                                    <span class="font-bold text-blue-600 text-lg w-12">40%</span>
+                                    <div class="w-full bg-blue-200 rounded-full h-5"><div class="bg-blue-500 h-5 rounded-full" style="width: 40%"></div></div>
+                                    <span class="ml-3 font-medium">Xây Dựng Quan Hệ</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="font-bold text-blue-600 text-lg w-12">30%</span>
+                                    <div class="w-full bg-blue-200 rounded-full h-5"><div class="bg-blue-500 h-5 rounded-full" style="width: 30%"></div></div>
+                                    <span class="ml-3 font-medium">Tìm Hiểu Nhu Cầu</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="font-bold text-gray-500 text-lg w-12">20%</span>
+                                    <div class="w-full bg-gray-200 rounded-full h-5"><div class="bg-gray-400 h-5 rounded-full" style="width: 20%"></div></div>
+                                    <span class="ml-3">Trình Bày</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="font-bold text-gray-500 text-lg w-12">10%</span>
+                                    <div class="w-full bg-gray-200 rounded-full h-5"><div class="bg-gray-400 h-5 rounded-full" style="width: 10%"></div></div>
+                                    <span class="ml-3">Chốt Sale</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-blue-100 p-4 rounded-lg">
+                           <p class="font-bold text-blue-900">Sức mạnh của niềm tin:</p>
+                           <p class="text-blue-800">"Niềm tin càng lớn, giao dịch càng nhanh, chi phí càng thấp. Khi khách hàng đã tin, việc chốt sale chỉ còn là thủ tục."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The 5P New Model in Detail -->
+        <section class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 section-fade-in">
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-3">Hành Trình 5P Của "Người Nông Dân"</h2>
+                    <p class="text-lg text-gray-600 max-w-3xl mx-auto">Đây không phải là quy trình, đây là một hành trình xây dựng giá trị cùng khách hàng.</p>
+                </div>
+                <div class="max-w-3xl mx-auto">
+                    <div class="timeline relative">
+                        <!-- Step 1: People -->
+                        <div class="timeline-item section-fade-in">
+                            <div class="timeline-icon bg-blue-100 border-blue-200"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg></div>
+                            <p class="text-sm font-semibold text-blue-600 tracking-wider">BƯỚC 1</p>
+                            <h3 class="text-2xl font-bold text-gray-900 mt-1 mb-2">People (Con Người)</h3>
+                             <p class="font-semibold text-gray-800 mt-3 mb-2">Lý do cốt lõi:</p>
+                            <ul class="list-disc list-inside space-y-1 text-gray-600">
+                                <li>Mọi giao dịch đều cần nền tảng là sự tin tưởng.</li>
+                                <li>Tập trung vào con người là xây dựng một cây cầu kết nối, không phải một bức tường.</li>
+                            </ul>
+                            <p class="italic block mt-4 text-blue-800 bg-blue-50 p-3 rounded-lg">"Khi người ta tin rồi, không cần cậy miệng, tự khắc người ta sẽ nói."</p>
+                        </div>
+                        <!-- Step 2: Pain Points -->
+                        <div class="timeline-item section-fade-in">
+                            <div class="timeline-icon bg-pink-100 border-pink-200"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-pink-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.546-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg></div>
+                            <p class="text-sm font-semibold text-pink-600 tracking-wider">BƯỚC 2</p>
+                            <h3 class="text-2xl font-bold text-gray-900 mt-1 mb-2">Pain Points (Nỗi Đau)</h3>
+                             <p class="font-semibold text-gray-800 mt-3 mb-2">Lý do cốt lõi:</p>
+                            <ul class="list-disc list-inside space-y-1 text-gray-600">
+                                <li>Khách hàng không mua sản phẩm, họ mua "liều thuốc" cho vấn đề của họ.</li>
+                                <li>Tìm ra nỗi đau giúp bạn chuyển vai trò từ người bán hàng thành một người đồng hành.</li>
+                            </ul>
+                        </div>
+                        <!-- Step 3: Priorities -->
+                        <div class="timeline-item section-fade-in">
+                            <div class="timeline-icon bg-orange-100 border-orange-200"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" /></svg></div>
+                            <p class="text-sm font-semibold text-orange-600 tracking-wider">BƯỚC 3</p>
+                            <h3 class="text-2xl font-bold text-gray-900 mt-1 mb-2">Priorities (Ưu Tiên)</h3>
+                            <p class="font-semibold text-gray-800 mt-3 mb-2">Lý do cốt lõi:</p>
+                            <ul class="list-disc list-inside space-y-1 text-gray-600">
+                                <li>Khách hàng chỉ chi tiền để giải quyết nỗi đau lớn nhất và cấp bách nhất.</li>
+                                <li>Biết ưu tiên giúp bạn tập trung vào giải pháp có giá trị cao nhất với họ.</li>
+                            </ul>
+                             <p class="italic block mt-4 text-orange-800 bg-orange-50 p-3 rounded-lg">"Nỗi đau khác nhau dẫn đến ưu tiên khác nhau."</p>
+                        </div>
+                         <!-- Step 4: Product -> Solution -->
+                        <div class="timeline-item section-fade-in">
+                            <div class="timeline-icon bg-purple-100 border-purple-200"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-12v4m-2-2h4m5 6v4m-2-2h4M4 21V10a2 2 0 012-2h12a2 2 0 012 2v11" /></svg></div>
+                            <p class="text-sm font-semibold text-purple-600 tracking-wider">BƯỚC 4</p>
+                            <h3 class="text-2xl font-bold text-gray-900 mt-1 mb-2">Product (Sản phẩm trở thành GIẢI PHÁP)</h3>
+                            <p class="font-semibold text-gray-800 mt-3 mb-2">Lý do cốt lõi:</p>
+                            <ul class="list-disc list-inside space-y-1 text-gray-600">
+                                <li>Lúc này, bạn không còn bán sản phẩm, mà là đưa ra một giải pháp được "thiết kế riêng".</li>
+                                <li>Lời đề nghị mang tính cá nhân hóa cao sẽ có sức nặng hơn rất nhiều.</li>
+                            </ul>
+                            <p class="italic block mt-4 text-purple-800 bg-purple-50 p-3 rounded-lg">"Sản phẩm lúc này không phải là sản phẩm nữa, mà nó là giải pháp để loại bỏ nỗi đau."</p>
+                        </div>
+                        <!-- Step 5: Proof -->
+                        <div class="timeline-item section-fade-in">
+                            <div class="timeline-icon bg-green-100 border-green-200"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" /></svg></div>
+                            <p class="text-sm font-semibold text-green-600 tracking-wider">BƯỚC 5</p>
+                            <h3 class="text-2xl font-bold text-gray-900 mt-1 mb-2">Proof (Bằng Chứng)</h3>
+                             <p class="font-semibold text-gray-800 mt-3 mb-2">Lý do cốt lõi:</p>
+                            <ul class="list-disc list-inside space-y-1 text-gray-600">
+                                <li>Là lời xác nhận cuối cùng cho tất cả những gì bạn đã xây dựng.</li>
+                                <li>Giúp khách hàng an tâm và hợp lý hóa quyết định mua hàng của họ.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="container mx-auto px-6 py-10 text-center">
+            <p class="text-3xl font-bold mb-2">Bán hàng là phụng sự</p>
+            <p class="text-gray-400">Hãy trở thành một "Người Nông Dân" bản lĩnh, xây dựng niềm tin và mang lại giá trị thật.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.section-fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+
+</body>
+</html>
+
